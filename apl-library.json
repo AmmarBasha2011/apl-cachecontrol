@@ -1,0 +1,20 @@
+{
+  "name": "cachecontrol",
+  "package": "cachecontrol",
+  "version": "1.0.0",
+  "title": "مكتبة cachecontrol — تخزين مؤقت لـ HTTP للغة APL",
+  "description": "تخزين مؤقت لـ HTTP. كلمات عربية للغة APL تلف حزمة cachecontrol.",
+  "entry": "cachecontrol_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cachecontrol"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cachecontrol"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cachecontrol"
+}
